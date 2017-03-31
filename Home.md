@@ -6,3 +6,6 @@ It is a syntax or language for finding any element on the web page using XML pat
 
 ### Why we use XPATH? 
 In Selenium automation, if **the elements are not found by the general locators** like __id__, __class__, __name__, etc. then XPAT is used to find an element on the web page .
+
+#### Basic Syntax 
+    //tagname[@attribute='value']
