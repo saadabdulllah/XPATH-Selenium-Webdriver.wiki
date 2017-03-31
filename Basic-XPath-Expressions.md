@@ -32,9 +32,9 @@ __XPath expressions are constructed using the operators and special characters s
     //@id
 
 #### Wildcard with attribute  
-    ./*[@id]
+    ./*[@id='name']
 
 #### Filter pattern 
-    //@[@id='filter'][@title='contacts']
+    //*[@id='filter'][@title='contacts']
 
 
