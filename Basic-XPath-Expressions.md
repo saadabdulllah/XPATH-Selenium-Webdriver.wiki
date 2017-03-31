@@ -15,5 +15,26 @@ __XPath expressions are constructed using the operators and special characters s
 |( )        |Groups operations to explicitly establish precedence.                                  |
 |[ ]        |Applies a filter pattern.                                                              |
 
+<hr>
+
+# Examples
+
+#### Path Operators
+    /div
+    //div
+
+#### Current node
+    ./
+#### Parent node
+    ../
+
+#### Attribute 
+    //@id
+
+#### Wildcard with attribute  
+    ./*[@id]
+
+#### Filter pattern 
+    //@[@id='filter'][@title='contacts']
 
 
