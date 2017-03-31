@@ -1,4 +1,5 @@
-##Types of xpath
+## Types of XPATH
+
 There are two types of XPath:
 * Absolute XPath
 * Relative XPath
