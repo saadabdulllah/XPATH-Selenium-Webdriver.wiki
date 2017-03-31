@@ -10,3 +10,7 @@ The ADD-ONS are:
 
 
 ![add-ons](https://raw.githubusercontent.com/saadabdulllah/XPATH-Selenium-Webdriver/master/images/xpath-add-ons.png)
+
+After adding all the add-ons, we get a similar look on fireforx web browser.
+
+//TODO : Add image here
