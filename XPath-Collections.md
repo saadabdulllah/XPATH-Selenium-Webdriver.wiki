@@ -8,15 +8,20 @@ XPath expression select nodes or list of nodes on the basis of attributes like I
     //div[@class='caption']
     //img[@name='tiger']
 
-xpath functions: allow one to create complex conditions.
-* position(): relative position of current document item.
-* last(): number of total document items in context.
-* node(): the node we're at in the tree.
-* count(nodeset): how many things match a pattern.
-* text(): //td[text()=‘UserID']
-* contains(): 
-* starts-with(): //label[starts-with(@id,'message’)]
-*
+## XPATH functions
+
+XPATH functions: allow one to create complex conditions.
+> position(): relative position of current document item.
+
+> last(): number of total document items in context.
+
+> text(): 
+
+> contains(): 
+
+> starts-with():
+
+> ends-with(): 
 xpath axes: qualify how to interpret a name.
 * child: interpret names as children of current node.
 * self:: - current node.
