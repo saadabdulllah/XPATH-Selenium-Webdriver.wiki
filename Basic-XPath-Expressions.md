@@ -3,7 +3,7 @@
 __XPath expressions are constructed using the operators and special characters shown in the following table.__
 
 | Operators | Description|  
-|:---------:|:-------------------------------------------------------------------------------------:|
+|:---------:|:--------------------------------------------------------------------------------------|
 |/          |Child operator; selects immediate children.                                            |
 |//         |Recursive descent; searches for the specified element at any depth.                    |
 |.          |Indicates the current context.                                                         |
