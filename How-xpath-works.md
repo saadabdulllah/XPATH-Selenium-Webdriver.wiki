@@ -1,1 +1,0 @@
-XPath is defined as XML path. It is a syntax or language for finding any element on the web page using XML path expression.
