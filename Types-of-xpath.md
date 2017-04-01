@@ -9,7 +9,7 @@ Avdulate path  is the direct way to find the element.
 
 The **disadvantage** of the absolute XPath is that if there are any changes made in the path of the element then that XPath gets failed.
 
-####Absolute XPath Systax: 
+### Absolute XPath Systax: 
 
     html/body/div[1]/section/div[1]/div/div/div/div[1]/div/div/div/div/div[3]/div[1]/div/h4[1]/b
 
