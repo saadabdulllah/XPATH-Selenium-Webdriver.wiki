@@ -126,7 +126,7 @@ Result: It will locate at paragraph 2
 
 #### Another way to locate the position by using [] operator. 
 
-.//*[@id='wiki-body']//p[2]
+`.//*[@id='wiki-body']//p[2]`
 
 ***
 
@@ -154,15 +154,66 @@ Result: It will locate at **Last** paragraph.
 ### self::
 current node.
 
+    <div id="wiki-body" class="wiki-body gollum-markdown-content instapaper_body">
+       <div class="markdown-body">
+         <ul>
+          <li id="mid_11_message">First</li>
+          <li id="mid_12_message">2nd</li>
+          <li id="mid_13_message">3rd</li>
+          <li id="mid_14_message">Last</li>
+       </ul>
+     <div>
+
+**xpath**
+
+`.//div[@id='wiki-body']//li[2]/self::li`
+
+Result: It will locate current node. 
+**Another way to do it, just using the dot(.) operator**
+
 ***
 
 ### child:: 
 interpret names as children of current node.
 
+    <div id="wiki-body" class="wiki-body gollum-markdown-content instapaper_body">
+       <div class="markdown-body">
+          <ul>
+              <li id="mid_11_message">First</li>
+              <li id="mid_12_message">2nd</li>
+              <li id="mid_13_message">3rd</li>
+              <li id="mid_14_message">Last</li>
+         </ul>
+       </div>
+    </div> 
+
+**xpath**
+
+`.//div[@id='wiki-body']//ul/child::li`
+
+Result: It will locate all li nodes. 
+
 ***
 
 ### parent::
 parent of current node.
+
+    <div id="wiki-body" class="wiki-body gollum-markdown-content instapaper_body">
+       <div class="markdown-body">
+          <ul>
+              <li id="mid_11_message">First</li>
+              <li id="mid_12_message">2nd</li>
+              <li id="mid_13_message">3rd</li>
+              <li id="mid_14_message">Last</li>
+         </ul>
+       </div>
+    </div> 
+
+**xpath**
+
+`.//div[@id='wiki-body']//li[4]/parent::ul`
+
+Result: It will locate all ul, parent node of li. 
 
 ***
 
