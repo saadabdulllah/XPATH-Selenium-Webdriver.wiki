@@ -53,7 +53,7 @@ Result: It will locate at **Last** paragraph.
 
 ### text()
 
-<div id="wiki-body" class="wiki-body gollum-markdown-content instapaper_body">
+    <div id="wiki-body" class="wiki-body gollum-markdown-content instapaper_body">
        <div class="markdown-body">
          <p>First</p>
          <p>And another item.</p>
