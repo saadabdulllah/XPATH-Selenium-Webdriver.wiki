@@ -124,6 +124,10 @@ relative position of current document item.
 
 Result: It will locate at paragraph 2
 
+#### Another way to locate the position by using [] operator. 
+
+.//*[@id='wiki-body']//p[2]
+
 ***
 
 ### last() 
