@@ -319,7 +319,7 @@ Result: It will locate all first ancestor.
 ### following:: 
 It will locate all the following or next nodes from the current node.
 
-<div id="wiki-body" class="wiki-body gollum-markdown-content instapaper_body">
+    <div id="wiki-body" class="wiki-body gollum-markdown-content instapaper_body">
        <div class="markdown-body">
           <ul>
               <li id="mid_11_message">~First~</li>
@@ -339,6 +339,7 @@ Result: It will locate last two li.
 #### more example
 
 `//type='text']//following::input'
+
  `//*[@type='text']//following::input[1]
 
 ***
