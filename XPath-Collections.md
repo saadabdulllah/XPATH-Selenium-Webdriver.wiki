@@ -214,11 +214,37 @@ parent of current node.
 `.//div[@id='wiki-body']//li[4]/parent::ul`
 
 Result: It will locate all ul, parent node of li. 
+**Another way to locate parent by using double dot(..) operator.**
 
 ***
 
 ### preceding:: 
-Select all nodes that come before the current node as shown in the below screen.
+Select all nodes that come before the current node as shown in the below.
+
+    <div id="wiki-body" class="wiki-body gollum-markdown-content instapaper_body">
+     <div class="markdown-body_one">
+          <ul>
+              <li id="mid_11_message">First</li>
+              <li id="mid_12_message">2nd</li>
+              <li id="mid_13_message">3rd</li>
+              <li id="mid_14_message">Last</li>
+         </ul>
+       </div>       
+     <div class="markdown-body_two">
+          <ul>
+              <li id="mid_11_message">First</li>
+              <li id="mid_12_message">2nd</li>
+              <li id="mid_13_message">3rd</li>
+              <li id="mid_14_message">Last</li>
+         </ul>
+       </div>
+    </div> 
+
+**xpath**
+
+`.//*[@id='wiki-body_two']//li[4]/preceding::li`
+
+Result: It will locate all li, except last li node form `<div class="markdown-body_two">` . 
 
 ***
 
