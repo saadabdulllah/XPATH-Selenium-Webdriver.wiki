@@ -346,22 +346,57 @@ Result: It will locate last two li.
 
 # XPath Operators
 
-### or
+### and
+Using and to verify precisely  
 
-`//input[@type='submit' AND @name=‘btnLogin’]`
+    //input[@type='submit' AND @name=‘btnLogin’]
 
 ***
 
-### and 
+### or 
+Using or to verify precisely  
 
- //*[@type='submit' OR @name=‘btnReset']
+    //*[@type='submit' OR @name=‘btnReset']
 
 ***
 
 ### +
 
+     <div id="wiki-body" class="wiki-body gollum-markdown-content instapaper_body">
+       <div class="markdown-body">
+          <ul>
+              <li id="mid_11_message">**First**</li>
+              <li id="mid_12_message">2nd</li>
+              <li id="mid_13_message">3rd</li>
+              <li id="mid_14_message">Last</li>
+         </ul>
+       </div>
+    </div> 
+
+**xpath**
+
+`//li//following-sibling::li[position()=2+1]`
+
+Result: The xpath will locate at last li.
 ***
 
 ### -
+
+   <div id="wiki-body" class="wiki-body gollum-markdown-content instapaper_body">
+       <div class="markdown-body">
+          <ul>
+              <li id="mid_11_message">**First**</li>
+              <li id="mid_12_message">2nd</li>
+              <li id="mid_13_message">3rd</li>
+              <li id="mid_14_message">Last</li>
+         </ul>
+       </div>
+    </div> 
+
+**xpath**
+
+`//li[last()-3]`
+
+Result: It will locate at first li. 
 
 ***
