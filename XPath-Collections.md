@@ -7,7 +7,9 @@ XPath expression select nodes or list of nodes on the basis of attributes like I
     //input[@id='username']
     //div[@class='caption']
     //img[@name='tiger']
+
 ---
+
 # XPATH functions
 
 XPATH functions allow one to create complex conditions.
@@ -30,7 +32,6 @@ Result: It will locate at paragraph 2
 
 ***
 
-
 ### last() 
 number of total document items in context.
 
@@ -41,6 +42,8 @@ number of total document items in context.
          <p>Last</p>
        </div>
      <div>
+
+**xpath**
 
 `.//*[@id='wiki-body']//p[last()]`
 
@@ -75,53 +78,86 @@ __sometimes some attributes act as dynamic like here class attribute value is ch
     
     <a class="header-search-23wq no-underline" href="/saadabdulllah/XPATH-Selenium-Webdriver/wiki/XPath-Collections/_edit">This repository</a>
    
-xpath
+**xpath**
+
 `.//*[contains(@class,'header-search-23')]`
 
 
-
-
-
-> starts-with():
-
-> ends-with(): 
+### starts-with()
 
 ***
 
-## XPATH axes
+###ends-with(): 
 
-> self:: - current node.
+***
 
+# XPATH axes
 
-> child:: interpret names as children of current node.
+### self::
+current node.
 
-> parent:: - parent of current node.
+***
 
-> preceding:: Select all nodes that come before the current node as shown in the below screen.
+### child:: 
+interpret names as children of current node.
 
-> preceding-sibling:: - siblings before current node.
+***
 
-    following-sibling:: - siblings after current node. 
-    //*[@type='submit']//following-sibling::input
+### parent::
+parent of current node.
 
-> descendant-or-self:: - current node or descendants.
+***
 
-> ancestor:: Selects all ancestors (parent, grandparent, etc.) of the current node
+### preceding:: 
+Select all nodes that come before the current node as shown in the below screen.
 
-> following:: 
-    //*[@type='text']//following::input  || //*[@type='text']//following::input[1]
+***
 
-XPath Operators
+### preceding-sibling:: 
+siblings before current node.
 
-> or : 
+***
 
-    //input[@type='submit' AND @name=‘btnLogin’]
+### following-sibling::
+siblings after current node. 
 
-> and : 
+***  
 
-    //*[@type='submit' OR @name=‘btnReset']
+### descendant-or-self::
+-current node or descendants.
 
-> +
+***
 
-> -
+### ancestor:: 
+-Selects all ancestors (parent, grandparent, etc.) of the current node
 
+***
+
+following:: 
+
+    
+//*[@type='text']//following::input  || //*[@type='text']//following::input[1]
+
+***
+
+# XPath Operators
+
+### or
+
+`//input[@type='submit' AND @name=‘btnLogin’]`
+
+***
+
+### and 
+
+ //*[@type='submit' OR @name=‘btnReset']
+
+***
+
+### +
+
+***
+
+### -
+
+***
