@@ -133,7 +133,7 @@ siblings after current node.
 
 ***
 
-following:: 
+### following:: 
 
     
 //*[@type='text']//following::input  || //*[@type='text']//following::input[1]
