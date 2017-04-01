@@ -235,7 +235,7 @@ Select all nodes that come before the current node as shown in the below.
               <li id="mid_11_message">First</li>
               <li id="mid_12_message">2nd</li>
               <li id="mid_13_message">3rd</li>
-              <li id="mid_14_message">Last</li>
+              <li id="mid_14_message">~Last~</li>
          </ul>
        </div>
     </div> 
@@ -251,22 +251,95 @@ Result: It will locate all li, except last li node form `<div class="markdown-bo
 ### preceding-sibling:: 
 siblings before current node.
 
+    <div id="wiki-body" class="wiki-body gollum-markdown-content instapaper_body">
+       <div class="markdown-body">
+          <ul>
+              <li id="mid_11_message">First</li>
+              <li id="mid_12_message">2nd</li>
+              <li id="mid_13_message">3rd</li>
+              <li id="mid_14_message">Last</li>
+         </ul>
+       </div>
+    </div> 
+
+**xpath**
+
+`.//*[@id='wiki-body_two']//li[4]/preceding::li`
+
+Result: It will locate all li, except last li node form `<div class="markdown-body_two">` . 
+
+
 ***
 
 ### following-sibling::
 siblings after current node. 
+
+     <div id="wiki-body" class="wiki-body gollum-markdown-content instapaper_body">
+       <div class="markdown-body">
+          <ul>
+              <li id="mid_11_message">~First~</li>
+              <li id="mid_12_message">2nd</li>
+              <li id="mid_13_message">3rd</li>
+              <li id="mid_14_message">Last</li>
+         </ul>
+       </div>
+    </div> 
+
+**xpath**
+
+`.//ul/child::li[@id='mid_11_message']/following-sibling::li`
+
+Result: It will locate all li, except fisrt li node form/
+
 
 ***  
 
 ### ancestor:: 
 -Selects all ancestors (parent, grandparent, etc.) of the current node
 
+     <div id="wiki-body" class="wiki-body gollum-markdown-content instapaper_body">
+       <div class="markdown-body">
+          <ul>
+              <li id="mid_11_message">~First~</li>
+              <li id="mid_12_message">2nd</li>
+              <li id="mid_13_message">3rd</li>
+              <li id="mid_14_message">Last</li>
+         </ul>
+       </div>
+    </div> 
+
+**xpath**
+
+`.//ul/child::li[@id='mid_13_message']/ancestor::div[1]`
+
+Result: It will locate all first ancestor.
+
 ***
 
 ### following:: 
+It will locate all the following or next nodes from the current node.
 
-    
-//*[@type='text']//following::input  || //*[@type='text']//following::input[1]
+<div id="wiki-body" class="wiki-body gollum-markdown-content instapaper_body">
+       <div class="markdown-body">
+          <ul>
+              <li id="mid_11_message">~First~</li>
+              <li id="mid_12_message">2nd</li>
+              <li id="mid_13_message">3rd</li>
+              <li id="mid_14_message">Last</li>
+         </ul>
+       </div>
+    </div> 
+
+**xpath**
+
+`//li[@id='mid_12_message']/following::li`
+
+Result: It will locate last two li.
+
+#### more example
+
+`//type='text']//following::input'
+ `//*[@type='text']//following::input[1]
 
 ***
 
