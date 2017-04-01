@@ -1,12 +1,23 @@
 # Basic Relative XPATH Syntax 
-   
+
+XPath expression select nodes or list of nodes on the basis of attributes like ID , Name, Classname   
+
+#### Using single attribute   
     /tagname[@attribute='Value']
 
-XPath expression select nodes or list of nodes on the basis of attributes like ID , Name, Classname
+### Example
 
     //input[@id='username']
     //div[@class='caption']
     //img[@name='tiger']
+
+#### Using multiple attribute
+    //tagname[@attribute1='value1'][@attribute2='value2']
+
+### Example
+
+    //a[@id=’usename’][@name=’name’] 
+    //img[@src=''][@href=''][@title='']
 
 ---
 
