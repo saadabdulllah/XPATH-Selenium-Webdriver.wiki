@@ -338,9 +338,9 @@ Result: It will locate last two li.
 
 #### more example
 
-`//type='text']//following::input'
+`//type='text']//following::input`
 
- `//*[@type='text']//following::input[1]
+ `//*[@type='text']//following::input[1]`
 
 ***
 
