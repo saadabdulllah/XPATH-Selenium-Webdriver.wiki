@@ -46,20 +46,40 @@ Result: It will locate at **Middle** paragraph.
 ### contains()
 
 The contain feature has an ability to find the element with partial text. 
-__sometimes some attributes act as dynamic like here class attribute value is changing after header-search-23__
+__sometimes some attributes act as dynamic like here class attribute value is changing after header1-search-23__
     
-    <a class="header-search-23hk no-underline" href="/saadabdulllah/XPATH-Selenium-Webdriver/wiki/XPath-Collections/_edit">This repository</a>
+    <a class="header1-search-23hk no-underline" href="/saadabdulllah/XPATH-Selenium-Webdriver/wiki/XPath-Collections/_edit">This repository</a>
     
-    <a class="header-search-23wq no-underline" href="/saadabdulllah/XPATH-Selenium-Webdriver/wiki/XPath-Collections/_edit">This repository</a>
+    <a class="header2-search-23wq no-underline" href="/saadabdulllah/XPATH-Selenium-Webdriver/wiki/XPath-Collections/_edit">This repository</a>
    
 **xpath**
 
-`.//*[contains(@class,'header-search-23')]`
+`.//a[contains(@class,'-search-23')]`
+
+Result: It will locate both elements. 
 
 ---
 
 
 ### starts-with()
+starts-with function finds the element whose attribute value changes on refresh or any operation on the webpage.
+This function grab the attribute of a tag that starts with something. It is very useful for those tags that dynamically changing. 
+
+    <div id="wiki-body" class="wiki-body gollum-markdown-content instapaper_body">
+       <div class="markdown-body">
+         <ul>
+          <li id="message_11">First</li>
+          <li id="message_12">2nd</li>
+          <li id="message_13">3rd</li>
+          <li id="message_14">Last</li>
+       </ul>
+     <div>
+
+**xpath**
+
+`//li[starts-with(@id,'message_')]`
+
+Result: It will locate all li tags.
 
 ***
 
