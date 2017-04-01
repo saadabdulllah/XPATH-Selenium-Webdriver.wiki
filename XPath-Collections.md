@@ -5,7 +5,7 @@ XPath expression select nodes or list of nodes on the basis of attributes like I
 #### Using single attribute   
     /tagname[@attribute='Value']
 
-### Example
+#### Example
 
     //input[@id='username']
     //div[@class='caption']
@@ -14,7 +14,7 @@ XPath expression select nodes or list of nodes on the basis of attributes like I
 #### Using multiple attribute
     //tagname[@attribute1='value1'][@attribute2='value2']
 
-### Example
+#### Example
 
     //a[@id=’usename’][@name=’name’] 
     //img[@src=''][@href=''][@title='']
@@ -135,11 +135,6 @@ siblings before current node.
 siblings after current node. 
 
 ***  
-
-### descendant-or-self::
--current node or descendants.
-
-***
 
 ### ancestor:: 
 -Selects all ancestors (parent, grandparent, etc.) of the current node
