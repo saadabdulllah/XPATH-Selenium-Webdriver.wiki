@@ -88,6 +88,7 @@ Result: It will locate all li tags.
 Similar as starts-with(), the function ends-with() behave same. Only difference is, instated of looks from the 1st, it looks form the **Last.**  
 
 ### NOTE : ends-with() function only works in XPATH 2.0. ~ends-with() will not work in Xpath version 1.0.~
+Solution for this is by use **contains() function.**
 
     <div id="wiki-body" class="wiki-body gollum-markdown-content instapaper_body">
        <div class="markdown-body">
