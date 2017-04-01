@@ -83,7 +83,27 @@ Result: It will locate all li tags.
 
 ***
 
-### ends-with(): 
+### ends-with()
+
+Similar as starts-with(), the function ends-with() behave same. Only difference is, instated of looks from the 1st, it looks form the **Last.**  
+
+### NOTE : ends-with() function only works in XPATH 2.0. ~ends-with() will not work in Xpath version 1.0.~
+
+    <div id="wiki-body" class="wiki-body gollum-markdown-content instapaper_body">
+       <div class="markdown-body">
+         <ul>
+          <li id="mid_11_message">First</li>
+          <li id="mid_12_message">2nd</li>
+          <li id="mid_13_message">3rd</li>
+          <li id="mid_14_message">Last</li>
+       </ul>
+     <div>
+
+**xpath**
+
+`//li[ends-with(@id,'_message')]`
+
+Result: It will locate all li tags.
 
 ***
 
