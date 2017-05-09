@@ -149,6 +149,20 @@ Result: It will locate at **Last** paragraph.
 
 ***
 
+###substring()
+
+Returns the substring of the first argument starting at the position specified in the second argument and the length specified in the third argument.
+
+    string substring(string, number, number?)
+
+The following examples illustrate unusual cases.
+substring("12345", 1.5, 2.6) returns "234"
+substring("12345", 0, 3) returns "12"
+substring("12345", 0 div 0, 3) returns ""
+substring("12345", 1, 0 div 0) returns ""
+substring("12345", -42, 1 div 0) returns "12345"
+substring("12345", -1 div 0, 1 div 0) returns ""
+
 # XPATH axes
 
 ### self::
