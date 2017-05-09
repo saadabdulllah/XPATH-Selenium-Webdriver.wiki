@@ -151,6 +151,8 @@ Result: It will locate at **Last** paragraph.
 
 ### substring()
 
+`https://msdn.microsoft.com/en-us/library/ms256115(v=vs.110).aspx`
+
 Returns the substring of the first argument starting at the position specified in the second argument and the length specified in the third argument.
 
     string substring(string, number, number?)
