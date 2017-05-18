@@ -163,7 +163,16 @@ Returns the substring of the first argument starting at the position specified i
     substring("12345", 0 div 0, 3) returns ""
     substring("12345", 1, 0 div 0) returns ""
     substring("12345", -42, 1 div 0) returns "12345"
-    substring("12345", -1 div 0, 1 div 0) returns ""
+    substring("12345", -1 div 0, 1 div 0) returns ""]
+
+
+### exists()
+
+
+### matches()
+
+
+### count()
 
 # XPATH axes
 
